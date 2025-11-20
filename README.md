@@ -52,10 +52,7 @@ If ESLint is configured, run:
 
 If you want to contribute, fork the repo and open a pull request. Keep changes small and descriptive. Update this README with any new setup steps if needed.
 
-## Notes about Git
 
-- A local Git repo has been initialized and the initial commit created.
-- The repo config uses a local Git user name/email; change them with:
 
   git config user.name "Your Name"
   git config user.email "you@example.com"
